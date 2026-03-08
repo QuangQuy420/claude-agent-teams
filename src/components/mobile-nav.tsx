@@ -16,7 +16,7 @@ export function MobileNav() {
 
   return (
     <nav className="fixed bottom-0 left-0 right-0 z-50 border-t border-border bg-card md:hidden">
-      <div className="flex items-center justify-around py-2">
+      <div className="flex items-center justify-around py-1 pb-safe">
         {navItems.map((item) => {
           const isActive = pathname.startsWith(item.href);
           return (
@@ -24,7 +24,7 @@ export function MobileNav() {
               key={item.href}
               href={item.href}
               className={cn(
-                "flex flex-col items-center gap-1 px-3 py-1 text-xs font-medium transition-colors",
+                "flex flex-col items-center gap-1 px-4 py-2 text-xs font-medium transition-colors min-h-[44px] min-w-[44px] justify-center",
                 isActive
                   ? "text-[#58CC02]"
                   : "text-muted-foreground hover:text-foreground"

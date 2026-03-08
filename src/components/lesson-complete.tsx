@@ -90,7 +90,7 @@ export function LessonComplete({
         </h1>
 
         {/* Stats */}
-        <div className="flex gap-8 mt-4">
+        <div className="flex gap-4 sm:gap-8 mt-4">
           <div className="flex flex-col items-center gap-1">
             <span className="text-3xl font-extrabold text-[#FFC800]">
               {xpEarned}
@@ -116,7 +116,7 @@ export function LessonComplete({
 
         <Button
           onClick={() => router.push("/learn")}
-          className="mt-4 h-12 px-16 rounded-xl text-base font-bold bg-[#58CC02] hover:bg-[#4CAD02] text-white border-b-4 border-[#46A302] active:border-b-0 active:translate-y-1 transition-all"
+          className="mt-4 h-12 w-full sm:w-auto px-8 sm:px-16 rounded-xl text-base font-bold bg-[#58CC02] hover:bg-[#4CAD02] text-white border-b-4 border-[#46A302] active:border-b-0 active:translate-y-1 transition-all"
         >
           Continue
         </Button>

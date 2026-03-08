@@ -35,7 +35,7 @@ export function UnitCard({ title, description, order, lessons, color }: UnitCard
     <div className="w-full">
       {/* Unit banner */}
       <div
-        className="flex items-center justify-between rounded-xl px-6 py-4"
+        className="flex items-center justify-between rounded-xl px-4 py-3 sm:px-6 sm:py-4"
         style={{ backgroundColor: unitColor }}
       >
         <div>

@@ -59,7 +59,7 @@ export default async function LeaderboardPage() {
   }
 
   return (
-    <div className="mx-auto max-w-lg py-8">
+    <div className="mx-auto max-w-lg px-4 py-8">
       <Card>
         <CardHeader>
           <div className="flex items-center gap-2">
